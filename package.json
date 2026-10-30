@@ -1,0 +1,24 @@
+{
+  "name": "credential-rotation-engine",
+  "version": "0.1.0",
+  "description": "Motor de compliance e rotação de credenciais para cofres compatíveis com Bitwarden/Vaultwarden (dry-run por padrão, conectores plugáveis).",
+  "license": "MIT",
+  "author": "Lygia Teixeira",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "bin": {
+    "cre": "./bin/cre.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-syntax.js",
+    "demo:audit": "node bin/cre.js audit --demo --html out/compliance-demo.html",
+    "demo:rotate": "node bin/cre.js rotate --demo"
+  },
+  "dependencies": {
+    "ssh2": "1.16.0"
+  }
+}

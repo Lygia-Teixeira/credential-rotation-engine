@@ -1,0 +1,85 @@
+{
+  "_comment": "Inventario FICTICIO. Liga cada item do cofre (vaultItemId) a um conector e a um alvo. Nao contem segredos: o login SSH usa chave, agente ou outro item do cofre. Hosts em example.com; hostKeySha256 sao valores de exemplo. 'simulate' so tem efeito no modo --demo.",
+  "targets": [
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000001",
+      "connector": "ssh-linux-user",
+      "target": {
+        "ssh": { "host": "srv-01.example.com", "port": 22, "username": "rotator", "auth": "key", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample0" },
+        "user": "deploy",
+        "useSudo": true
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000002",
+      "connector": "mysql-user",
+      "target": {
+        "ssh": { "host": "db-01.example.com", "username": "rotator", "auth": "agent", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample1" },
+        "account": { "user": "app_orders", "host": "localhost" },
+        "adminDefaultsFile": "/etc/rotator/mysql-admin.cnf",
+        "useSudo": true
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000003",
+      "connector": "mysql-user",
+      "target": {
+        "ssh": { "host": "db-01.example.com", "username": "rotator", "auth": "agent", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample1" },
+        "account": { "user": "app_reports", "host": "10.0.0.%" },
+        "adminDefaultsFile": "/etc/rotator/mysql-admin.cnf",
+        "useSudo": true
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000004",
+      "connector": "ssh-linux-user",
+      "policy": { "maxAgeDays": 60 },
+      "target": {
+        "ssh": { "host": "srv-02.example.com", "username": "automation", "auth": "vault", "vaultItemId": "a1000000-0000-4000-8000-000000000008", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample2" },
+        "user": "backup",
+        "useSudo": true,
+        "simulate": "apply-fail"
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000005",
+      "connector": "mysql-user",
+      "target": {
+        "ssh": { "host": "db-02.example.com", "username": "rotator", "auth": "key", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample3" },
+        "account": { "user": "legacy_crm" },
+        "simulate": "apply-timeout"
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000007",
+      "connector": "ssh-linux-user",
+      "target": {
+        "ssh": { "host": "srv-03.example.com", "username": "rotator", "auth": "key", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample4" },
+        "user": "ops",
+        "useSudo": true,
+        "simulate": "precheck-fail"
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000006",
+      "connector": "whm-account",
+      "target": { "account": "exemplo" }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000099",
+      "connector": "ssh-linux-user",
+      "target": {
+        "ssh": { "host": "srv-04.example.com", "username": "rotator", "auth": "key", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample5" },
+        "user": "web"
+      }
+    },
+    {
+      "vaultItemId": "a1000000-0000-4000-8000-000000000008",
+      "connector": "ssh-linux-user",
+      "target": {
+        "ssh": { "host": "srv-02.example.com", "username": "automation", "auth": "key", "hostKeySha256": "SHA256:EXAMPLEexampleEXAMPLEexampleEXAMPLEexample2" },
+        "user": "automation; rm -rf /"
+      }
+    }
+  ]
+}

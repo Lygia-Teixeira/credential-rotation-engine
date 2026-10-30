@@ -1,0 +1,268 @@
+{
+  "_comment": "Export FICTICIO no formato JSON nao criptografado do Bitwarden. Nenhum dado real. Usado so pelo modo --demo e pelos testes.",
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "b2000000-0000-4000-8000-000000000001",
+      "name": "Servidores Linux"
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000002",
+      "name": "Bancos de dados"
+    },
+    {
+      "id": "b2000000-0000-4000-8000-000000000003",
+      "name": "Aplicacoes web"
+    }
+  ],
+  "items": [
+    {
+      "id": "a1000000-0000-4000-8000-000000000001",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000001",
+      "type": 1,
+      "reprompt": 0,
+      "name": "srv-01 / deploy (Linux)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "ssh://srv-01.example.com"
+          }
+        ],
+        "username": "deploy",
+        "password": "demo-only-fake-password-1",
+        "totp": null,
+        "passwordRevisionDate": "2026-05-10T09:00:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-05-10T09:00:00.000Z",
+      "creationDate": "2025-03-01T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000002",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000002",
+      "type": 1,
+      "reprompt": 0,
+      "name": "db-01 / app_orders (MySQL)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "mysql://db-01.example.com"
+          }
+        ],
+        "username": "app_orders",
+        "password": "demo-only-fake-password-2",
+        "totp": null,
+        "passwordRevisionDate": "2026-06-01T14:30:00.000Z"
+      },
+      "fields": [
+        {
+          "name": "Observação",
+          "value": "campo customizado que a rotação nunca deve tocar",
+          "type": 0,
+          "linkedId": null
+        }
+      ],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-06-01T14:30:00.000Z",
+      "creationDate": "2025-04-12T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000003",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000002",
+      "type": 1,
+      "reprompt": 0,
+      "name": "db-01 / app_reports (MySQL)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "mysql://db-01.example.com"
+          }
+        ],
+        "username": "app_reports",
+        "password": "demo-only-fake-password-3",
+        "totp": null,
+        "passwordRevisionDate": "2026-08-25T08:00:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-08-25T08:00:00.000Z",
+      "creationDate": "2025-04-12T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000004",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000001",
+      "type": 1,
+      "reprompt": 0,
+      "name": "srv-02 / backup (Linux)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "ssh://srv-02.example.com"
+          }
+        ],
+        "username": "backup",
+        "password": "demo-only-fake-password-4",
+        "totp": null,
+        "passwordRevisionDate": "2026-06-20T17:45:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-06-20T17:45:00.000Z",
+      "creationDate": "2025-06-01T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000005",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000002",
+      "type": 1,
+      "reprompt": 0,
+      "name": "db-02 / legacy_crm (MySQL)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "mysql://db-02.example.com"
+          }
+        ],
+        "username": "legacy_crm",
+        "password": "demo-only-fake-password-5",
+        "totp": null,
+        "passwordRevisionDate": null
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2025-11-02T11:00:00.000Z",
+      "creationDate": "2025-11-02T11:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000006",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000003",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Painel interno de chamados",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://tickets.example.com/login"
+          }
+        ],
+        "username": "ops-team",
+        "password": "demo-only-fake-password-6",
+        "totp": null,
+        "passwordRevisionDate": "2026-07-10T12:00:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-07-10T12:00:00.000Z",
+      "creationDate": "2025-01-20T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000007",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000001",
+      "type": 1,
+      "reprompt": 0,
+      "name": "srv-03 / ops (Linux)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "ssh://srv-03.example.com"
+          }
+        ],
+        "username": "ops",
+        "password": "demo-only-fake-password-7",
+        "totp": null,
+        "passwordRevisionDate": "2026-04-02T10:00:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-04-02T10:00:00.000Z",
+      "creationDate": "2025-02-02T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000008",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000001",
+      "type": 1,
+      "reprompt": 0,
+      "name": "srv-02 / automation (login SSH)",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "ssh://srv-02.example.com"
+          }
+        ],
+        "username": "automation",
+        "password": "demo-only-fake-password-8",
+        "totp": null,
+        "passwordRevisionDate": "2026-09-29T12:00:00.000Z"
+      },
+      "fields": [],
+      "collectionIds": null,
+      "passwordHistory": null,
+      "revisionDate": "2026-09-29T12:00:00.000Z",
+      "creationDate": "2025-06-01T10:00:00.000Z",
+      "deletedDate": null
+    },
+    {
+      "id": "a1000000-0000-4000-8000-000000000009",
+      "organizationId": null,
+      "folderId": "b2000000-0000-4000-8000-000000000003",
+      "type": 2,
+      "reprompt": 0,
+      "name": "Procedimento de plantão",
+      "notes": "Nota segura fictícia (não tem senha, fica fora da auditoria).",
+      "favorite": false,
+      "secureNote": {
+        "type": 0
+      },
+      "collectionIds": null,
+      "revisionDate": "2026-01-15T10:00:00.000Z",
+      "creationDate": "2026-01-15T10:00:00.000Z",
+      "deletedDate": null
+    }
+  ]
+}

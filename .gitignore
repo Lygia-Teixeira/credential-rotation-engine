@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Saídas geradas em tempo de execução (histórico, relatórios)
+data/
+out/
+
+# Sessão/configuração local do Bitwarden CLI
+.bw-data/
+*.log
